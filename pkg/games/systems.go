@@ -1523,6 +1523,48 @@ var Systems = map[string]System{
 			},
 		},
 	},
+	"AppleIIGS": {
+		Id:           "AppleIIGS",
+		Name:         "Apple IIGS",
+		Category:     CategoryComputer,
+		Manufacturer: ManufacturerApple,
+		ReleaseDate:  "1986-09-15",
+		Alias:        []string{"Apple-IIgs"},
+		Folder:       []string{"Apple-IIgs"},
+		Rbf:          "_Computer/Apple-IIgs",
+		Slots: []Slot{
+			{
+				// SmartPort hard drive (CONF_STR S0/S1)
+				Label: "Hard Drive",
+				Exts:  []string{".hdv", ".2mg", ".po"},
+				Mgl: &MglParams{
+					Delay:  1,
+					Method: "s",
+					Index:  0,
+				},
+			},
+			{
+				// 3.5" floppy (CONF_STR S2)
+				Label: "3.5\" Floppy",
+				Exts:  []string{".woz"},
+				Mgl: &MglParams{
+					Delay:  1,
+					Method: "s",
+					Index:  2,
+				},
+			},
+			{
+				// 5.25" floppy (CONF_STR S3)
+				Label: "5.25\" Floppy",
+				Exts:  []string{".dsk", ".do", ".nib"},
+				Mgl: &MglParams{
+					Delay:  1,
+					Method: "s",
+					Index:  3,
+				},
+			},
+		},
+	},
 	"Aquarius": {
 		Id:           "Aquarius",
 		Name:         "Mattel Aquarius",
